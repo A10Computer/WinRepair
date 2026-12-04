@@ -83,6 +83,6 @@ The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.t
 
 ☕ [Spende an Entwickler · Donate to the developer](https://ko-fi.com/alpha10)
 
-Alpha10 WinRepair · © Björn Scherf 2026 · alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
+Alpha10 WinRepair · © Alpha10.de alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
 
 </div>
