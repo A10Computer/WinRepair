@@ -1,47 +1,88 @@
-# Alpha10 WindRepair Tool
+<div align="center">
 
-![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-blue)
-![Language](https://img.shields.io/badge/language-DE%20%7C%20EN-green)
-![License](https://img.shields.io/badge/license-Freeware-lightgrey)
+# 🛠️ Alpha10 WinRepair
 
-Kostenloses, portables Reparatur- und Wartungstool für Windows 10 und 11 – keine Installation nötig.
+**Windows reparieren, prüfen und Telemetrie abschalten – ein Programm, keine Installation.**
+**Repair and check Windows, switch off telemetry – one program, no installation.**
 
-## Funktionen
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4)
+![Version](https://img.shields.io/badge/Version-3.3.1-0F8A6A)
+![Portable](https://img.shields.io/badge/Portable-Single%20EXE-555555)
+![License](https://img.shields.io/badge/Lizenz-Freeware%20privat%20%2F%20Verein%20%2F%20Schule-8A6D00)
 
-- **Systemreparatur:** SFC-Scan, DISM (CheckHealth / ScanHealth / RestoreHealth / Cleanup), CHKDSK mit Laufwerksauswahl
-- **Netzwerk:** ARP-/DNS-Reset, Firewall-Reset, TCP/IP-Stack-Reset, Netzwerkadapter neu starten, IP erneuern
-- **Bereinigung:** Datenträgerbereinigung, Outlook-/Teams-/Browser-Cache, Temp-Ordner, Prefetch
-- **Windows-Tools:** Geräte-Manager, Registry-Editor, Dienste, Systemkonfiguration, Datenträgerverwaltung, Aktivierungsstatus
-- **Windows Update:** Update-Einstellungen öffnen, Update-Dienste zurücksetzen
-- Zweisprachige Oberfläche (Deutsch/Englisch) mit automatischer Erkennung und manuellem Umschalter
-- Admin-Rechte nur bei Bedarf – kein erzwungener UAC-Prompt beim Start
-- Sicherheitsabfragen vor allen kritischen bzw. spürbaren Aktionen
-- Aktions-Log unter `C:\Temp\WindowsRepairTool.log`
-- Läuft als eigenständige `.exe`, keine Installation erforderlich
+![Windows Privacy](docs/screenshot-privacy.png)
 
-## Voraussetzungen
+**🇩🇪 [Deutsch](#-deutsch) · 🇬🇧 [English](#-english)**
 
-- Windows 10 oder Windows 11
-- Für einige Funktionen: Administratorrechte (werden im Tool bei Bedarf per Klick angefragt)
+</div>
 
-## Nutzung
+## 🇩🇪 Deutsch
 
-1. `WindowsRepairTool.exe` herunterladen und starten
-2. Hinweis- und Haftungsausschluss-Dialog bestätigen
-3. Gewünschte Funktion per Klick ausführen
+### ✨ Funktionen
 
-## Haftungsausschluss
+- 🛡️ **Windows Privacy** – Telemetrie, Werbe-ID, Tipps, Bing-Suche, Recall & Co. einzeln abschalten. Was schon aus ist, wird erkannt. Jede Änderung lässt sich zurücknehmen.
+- 🩺 **Systemanalyse** – Updates, Sicherheit, Datenträger, Treiber, Hitze, Bluescreens, Autostart. Mit Lösungsvorschlägen und Bericht (HTML/Text).
+- 🔧 **Reparaturen** – SFC, DISM, CHKDSK, Windows Update, Netzwerk, Drucker, Suche, Store-Apps, Audio, WMI.
+- 🧹 **Bereinigung** – Temp, Datenträger, Outlook-, Teams- und Browser-Cache.
+- 🔎 **Fehlercode-Erklärer** – Update- und Setup-Fehler wie `0x80070005` in verständlichen Worten.
+- 🌓 Hell & Dunkel · Deutsch & Englisch
 
-Die Nutzung dieses Tools erfolgt auf eigene Verantwortung. Einige Funktionen greifen tief in das System ein (z. B. Registry, Datenträgerprüfung, Update-Zurücksetzung) und können bei falscher Anwendung zu Datenverlust oder Systemproblemen führen.
+### 🚀 Start
 
-Es wird **keinerlei Gewähr oder Haftung** für Schäden jeglicher Art übernommen, die durch die Nutzung dieses Tools entstehen. Die Nutzung ist kostenlos und erfolgt „wie besehen" (as-is), ohne jegliche Garantie.
+1. `Alpha10-WinRepair.exe` herunterladen und starten
+2. Hinweis bestätigen
+3. Für erweiterte Funktionen als Administrator starten oder oben im Tool auf **Als Administrator neu starten**
 
+Windows 10 oder 11 · .NET Framework 4.8 (ab Windows 10 1903 dabei)
 
+### ⚖️ Haftung
 
-Important Notice
+Nutzung auf eigene Gefahr. Reparaturen greifen ins System ein – vorher sichern. Details: [Readme.pdf](Readme.pdf)
 
-**Use this tool at your own risk.** Some actions can modify system settings, clear logs, reset network configuration, or require a restart. Always create a restore point before running repair actions if possible.
+### 📜 Lizenz
 
-No liability is accepted for damage, data loss, misconfiguration, or system changes caused by using this tool.
+**Freeware** – kostenlos für Privatpersonen (private Nutzung), gemeinnützige Vereine und Schulen.
+**Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte, IT-Dienstleistungen gegen Entgelt) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
+Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt)
 
-WinRepairTool.exe - Free to use at your own risk!
+---
+
+## 🇬🇧 English
+
+### ✨ Features
+
+- 🛡️ **Windows Privacy** – switch off telemetry, advertising ID, tips, Bing search, Recall and more, one by one. Settings that are already off are detected. Every change can be undone.
+- 🩺 **System analysis** – updates, security, drives, drivers, heat, blue screens, startup. With suggested fixes and a report (HTML/text).
+- 🔧 **Repairs** – SFC, DISM, CHKDSK, Windows Update, network, printer, search, Store apps, audio, WMI.
+- 🧹 **Cleanup** – temp, disk, Outlook, Teams and browser cache.
+- 🔎 **Error code lookup** – update and setup errors like `0x80070005` in plain words.
+- 🌓 Light & dark · German & English
+
+### 🚀 Getting started
+
+1. Download and run `Alpha10-WinRepair.exe`
+2. Confirm the notice
+3. For repairs, click **Restart as administrator** at the top
+
+Windows 10 or 11 · .NET Framework 4.8 (included since Windows 10 1903)
+
+### ⚖️ Disclaimer
+
+Use at your own risk. Repairs change the system – back up first. Details: [Readme.pdf](Readme.pdf)
+
+### 📜 License
+
+**Freeware** – free for private individuals (private use), non-profit associations and schools.
+**Commercial use is not permitted** (companies, self-employed persons for their work, business devices, paid IT services) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
+The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt)
+
+---
+
+<div align="center">
+
+☕ [Spende an Entwickler · Donate to the developer](https://ko-fi.com/alpha10)
+
+Alpha10 WinRepair · © Björn Scherf 2026 · alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
+
+</div>
