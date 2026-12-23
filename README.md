@@ -11,7 +11,6 @@
 ![Portable](https://img.shields.io/badge/Portable-Single%20EXE-555555)
 ![License](https://img.shields.io/badge/Lizenz-Freeware%20privat%20%2F%20Verein%20%2F%20Schule-8A6D00)
 
-![Windows Privacy](docs/screenshot-privacy.png)
 
 **🇩🇪 [Deutsch](#-deutsch) · 🇬🇧 [English](#-english)**
 
