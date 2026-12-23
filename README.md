@@ -29,7 +29,7 @@
 
 ### 🚀 Start
 
-1. `Alpha10-WinRepair.exe` herunterladen und starten
+1. `Alpha10-WinRepair.exe` herunterladen und starten - https://alpha10.de/tools/Alpha10-Windows-Repair-Tool.php
 2. Hinweis bestätigen
 3. Für erweiterte Funktionen als Administrator starten oder oben im Tool auf **Als Administrator neu starten**
 
