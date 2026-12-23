@@ -86,6 +86,5 @@ Download: https://alpha10.de/tools/Alpha10-Windows-Repair-Tool.php
 
 ☕ [Spende an Entwickler · Donate to the developer](https://ko-fi.com/alpha10)
 
-Alpha10 WinRepair · © Alpha10.de alle Rechte vorbehalten · All rights reserved · [Lizenz / License](LICENSE.txt)
-
+Alpha10 WinRepair · © Alpha10.de alle Rechte vorbehalten · All rights reserved · 
 </div>
