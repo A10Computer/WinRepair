@@ -37,7 +37,7 @@ Windows 10 oder 11 · .NET Framework 4.8 (ab Windows 10 1903 dabei)
 
 ### ⚖️ Haftung
 
-Nutzung auf eigene Gefahr. Reparaturen greifen ins System ein – vorher sichern. Details: [Readme.pdf](Readme.pdf)
+Nutzung auf eigene Gefahr. Reparaturen greifen ins System ein – vorher sichern. 
 
 ### 📜 Lizenz
 
@@ -70,7 +70,7 @@ Windows 10 or 11 · .NET Framework 4.8 (included since Windows 10 1903)
 
 ### ⚖️ Disclaimer
 
-Use at your own risk. Repairs change the system – back up first. Details: [Readme.pdf](Readme.pdf)
+Use at your own risk. Repairs change the system – back up first. 
 
 ### 📜 License
 
