@@ -44,7 +44,9 @@ Nutzung auf eigene Gefahr. Reparaturen greifen ins System ein – vorher sichern
 
 **Freeware** – kostenlos für Privatpersonen (private Nutzung), gemeinnützige Vereine und Schulen.
 **Kommerzielle Nutzung ist nicht erlaubt** (Unternehmen, Selbstständige für ihre Arbeit, Firmengeräte, IT-Dienstleistungen gegen Entgelt) – eine kommerzielle Lizenz kann über [alpha10.de](https://alpha10.de) angefragt werden.
-Die EXE darf **unverändert und kostenlos** weitergegeben werden. Vollständiger Text: [LICENSE.txt](LICENSE.txt)
+Die EXE darf **unverändert und kostenlos** weitergegeben werden. 
+
+Tool-Seite nd download: https://alpha10.de/tools/Alpha10-Windows-Repair-Tool.php
 
 ---
 
@@ -75,7 +77,9 @@ Use at your own risk. Repairs change the system – back up first. Details: [Rea
 
 **Freeware** – free for private individuals (private use), non-profit associations and schools.
 **Commercial use is not permitted** (companies, self-employed persons for their work, business devices, paid IT services) – a commercial license can be requested via [alpha10.de](https://alpha10.de).
-The EXE may be passed on **unchanged and free of charge**. Full text: [LICENSE.txt](LICENSE.txt)
+The EXE may be passed on **unchanged and free of charge**. 
+
+Download: https://alpha10.de/tools/Alpha10-Windows-Repair-Tool.php
 
 ---
 
